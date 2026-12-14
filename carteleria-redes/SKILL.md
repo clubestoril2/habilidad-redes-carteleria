@@ -37,19 +37,33 @@ no puedes ejecutar código o tienes dudas, ignóralo.
 3. Una línea recordando que hay que comparar el escudo con el original antes
    de publicar.
 
-## 1. Poco texto en el cartel
+## 1. Poco texto en el cartel, pero con lo importante
 
-Como máximo **cuatro bloques y unas 20 palabras**:
+Como máximo **cinco bloques y unas 30 palabras**, por este orden de tamaño:
 
-- Título del evento (2-5 palabras).
-- Fecha y hora.
-- Precio, si es corto («Socios gratis · No socios 3 €»).
-- Opcional: una zona del club («Salón social») o una llamada («¡Apúntate!»).
+1. **Título** del evento (2-5 palabras).
+2. **Fecha y hora.**
+3. **Lo más destacado del evento**, en una línea corta: los dos o tres
+   reclamos que hacen que la gente quiera ir (quién viene, qué habrá). Por
+   ejemplo: «Con Papá Noel, el Grinch y Rodolfo el reno», «Paella, música en
+   directo y castillo hinchable», «Premios para los tres primeros». **No lo
+   omitas si el evento tiene reclamos con nombre propio.**
+4. **Precio**, si es corto («Socios gratis · No socios 3 €»).
+5. **Opcional, solo si cabe sin apretar**: una coletilla de pocas palabras
+   («Para toda la familia», «¡Apúntate!») o una zona del club («Salón
+   social»).
 
-Todo lo demás va en el texto de la publicación: descripción, quién actúa,
-normas, inscripción, contacto, eslóganes, etiquetas. En el cartel, **nada de
-frases descriptivas, enlaces ni códigos QR**, y no repitas el nombre del club:
-ya está en el escudo. Menos texto son también menos erratas.
+Lo que **no** va en el cartel, sino en el texto de la publicación:
+
+- **Frases de presentación o de ambiente** («La magia de la Navidad llega con
+  un espectáculo lleno de alegría, música y diversión»). No aportan datos.
+- Descripciones largas, programa completo, normas, inscripción, contacto.
+- Enlaces, códigos QR y etiquetas.
+- El nombre del club en letras: ya está en el escudo.
+
+La diferencia: «Con Papá Noel y el Grinch» es un **dato** que atrae;
+«un show lleno de sorpresas» es **relleno**. Los datos caben; el relleno no.
+Menos texto son también menos erratas.
 
 ## 2. Fechas, horas y precios
 
@@ -111,8 +125,10 @@ el aro negro; si es **claro**, sombra suave, para que se vea el aro amarillo.
   publicidad engañosa. Añade «Imagen ilustrativa» al texto de la publicación.
 - **Sin personas fotorrealistas** que parezcan artistas, monitores o socios
   reales, y sin niños realistas.
-- **Sin personajes ni marcas ajenas** (Grinch, Disney, superhéroes). Se pueden
-  nombrar en el texto de la publicación; en la imagen, motivos genéricos.
+- **Sin dibujar personajes ni marcas ajenas** (Grinch, Disney, superhéroes).
+  Se pueden **nombrar** por escrito, en el cartel y en la publicación, si
+  forman parte del evento; lo que no se hace es dibujarlos. En la imagen,
+  motivos genéricos (gorros, regalos, adornos).
 
 Prompt de la imagen (rellena los corchetes):
 
@@ -124,7 +140,9 @@ Motivo principal: [una sola idea visual del evento].
 Texto, en español, exactamente así y sin ningún otro texto:
 - Título grande: «[TÍTULO]»
 - Segundo nivel: «[Sábado 19 de diciembre · 19:30 H]»
-- Tercer nivel: «[Socios gratis · No socios 3 €]»
+- Tercer nivel: «[Con Papá Noel, el Grinch y Rodolfo el reno]»
+- Cuarto nivel: «[Socios gratis · No socios 3 €]»
+- Pequeño, opcional: «[Para toda la familia]»
 Letra gruesa y muy legible, alto contraste. Todo el texto en la banda central:
 el 13 % superior e inferior, solo fondo o decoración.
 
@@ -161,7 +179,8 @@ qué, fecha, hora y precio; con `#clubestoril2`.
 ## 7. Antes de entregar
 
 - [ ] Una sola imagen generada, sin código ni imágenes aparte.
-- [ ] Cuatro bloques y unas 20 palabras como máximo en el cartel.
+- [ ] Cinco bloques y unas 30 palabras como máximo en el cartel, con lo más
+      destacado del evento incluido y sin frases de relleno.
 - [ ] Fecha con el mes en letra; hora en 24 h con «H».
 - [ ] Sin comida ni personas fotorrealistas, sin personajes ni marcas ajenas.
 - [ ] Texto completo y versión para X, con `#clubestoril2` y sin dirección.
@@ -182,7 +201,9 @@ Texto del cartel:
 
 - «Gran Espectáculo Navideño»
 - «Sábado 19 de diciembre · 19:30 H»
+- «Con Papá Noel, el Grinch y Rodolfo el reno»
 - «Socios gratis · No socios 3 €»
+- «Para toda la familia» (solo si cabe)
 
 Pie de publicación:
 
