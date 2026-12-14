@@ -129,17 +129,39 @@ Para que ese único cartel funcione en todas partes:
 - Al superponer el escudo, bájalo a la banda central con `--margen-v 0.14`.
 - No generar carteles verticales altos (2:3, 9:16) para publicaciones.
 
-Solo si se pide expresamente otra pieza:
+**El 1:1 es el valor por defecto, no una obligación.** Usa otra proporción
+cuando:
 
-| Destino | Proporción | Tamaño |
-|---|---|---|
-| Solo Instagram / Facebook (más presencia en pantalla) | 4:5 vertical | 1080×1350 |
-| Historia de Instagram / Facebook, estado de WhatsApp | 9:16 vertical | 1080×1920 |
+- **lo pidan**: «apaisado», «horizontal», «retrato», «vertical», «para
+  historias»…; o
+- **el contenido quede claramente mejor** en otra distribución, aunque no lo
+  pidan. Por ejemplo: apaisado para un cuadro de emparejamientos, un horario
+  con varias columnas, una foto de grupo o una panorámica de las pistas;
+  retrato para una lista larga (menú, programa de fiestas por días) o una
+  figura de cuerpo entero.
 
-- En 4:5, lo importante dentro del cuadrado central.
+En ese caso elige la proporción adecuada de esta tabla y **avisa en la
+respuesta** de qué proporción has usado, por qué y en qué redes se verá
+recortado:
+
+| Distribución | Proporción | Tamaño | Dónde se recorta |
+|---|---|---|---|
+| Apaisado | 4:3 | 1200×900 | En ninguna; es la nativa de Google Maps. En Instagram ocupa poca pantalla |
+| Apaisado panorámico | 16:9 | 1920×1080 | Google Maps recorta los laterales; en Instagram queda muy pequeño |
+| Retrato | 4:5 | 1080×1350 | Google Maps recorta bastante arriba y abajo |
+| Historia / estado | 9:16 | 1080×1920 | Solo para historias y estados; no usar como publicación |
+
+- No uses proporciones más extremas que estas para una publicación
+  (ni más alto que 4:5 ni más ancho que 16:9).
+- En retrato 4:5, lo imprescindible dentro del cuadrado central, y si es
+  posible dentro de la banda central 4:3 para Google Maps.
+- En apaisado, lo imprescindible dentro del cuadrado central si el cartel va
+  también a Instagram, porque la cuadrícula del perfil recorta los laterales.
 - En historias, deja libres unos **250 px arriba y 350 px abajo**: los tapa la
   interfaz de la aplicación. Si no hay versión 9:16, el cartel cuadrado se
   puede subir a la historia tal cual, centrado sobre un fondo de color.
+- El escudo se superpone igual en cualquier proporción; `--margen-v 0.14` solo
+  hace falta en el cartel cuadrado.
 
 ## Paso 6 — Diseño que se lee en un móvil
 
@@ -178,7 +200,7 @@ Estructura, en este orden: formato, estilo, motivo principal, textos literales
 entre comillas con su jerarquía, zona reservada para el escudo y prohibiciones.
 
 ```text
-Cartel para publicación en redes sociales, formato cuadrado 1:1 (1080×1080).
+Cartel para publicación en redes sociales, formato cuadrado 1:1 (1080×1080) [o la proporción elegida en el paso 5].
 Estilo: ilustración plana no fotorrealista, colores [paleta], fondo sencillo.
 Motivo principal: [una sola idea visual relacionada con el evento].
 
@@ -217,7 +239,8 @@ ilustraciones sencillas de dibujo, nunca con aspecto de fotografía».
 - [ ] Fecha con el mes en letra y día de la semana correcto; hora en 24 h con «H».
 - [ ] Escudo oficial superpuesto, sin deformar, con realce según el fondo; no
       hay un segundo escudo ni aros dibujados por la IA.
-- [ ] Proporción 1:1 (salvo que se pida otra) y datos y escudo dentro de la banda central 4:3.
+- [ ] Proporción 1:1, salvo que se haya pedido otra o el contenido la requiera (y
+      en ese caso se ha avisado); datos y escudo dentro de la zona segura.
 - [ ] El título se lee con la imagen reducida al tamaño de una miniatura.
 - [ ] Sin comida fotorrealista, personas fotorrealistas, personajes ni marcas ajenas.
 - [ ] Pie de publicación y texto alternativo entregados.
