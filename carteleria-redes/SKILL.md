@@ -14,7 +14,8 @@ detalle va en el pie de publicación**.
 
 1. **El cartel** (o, si no puedes generar imágenes, el prompt listo para pegar en
    el generador de imágenes).
-2. **El pie de publicación** con todo lo que no cabe en el cartel.
+2. **El pie de publicación** con todo lo que no cabe en el cartel, y su
+   **versión resumida para X (Twitter)**.
 3. **El texto alternativo** (una o dos frases que describan la imagen e incluyan
    qué, cuándo y dónde, para lectores de pantalla).
 
@@ -304,14 +305,33 @@ QR ni texto decorativo.
 Para menús y ofertas, añade al estilo: «la comida se representa con
 ilustraciones sencillas de dibujo, nunca con aspecto de fotografía».
 
-## Paso 9 — El pie de publicación
+## Paso 9 — Los textos de la publicación
+
+Entrega siempre dos textos: el pie completo y la versión resumida para X.
+
+### Pie completo (Facebook, Instagram, WhatsApp, Telegram, Google Maps)
 
 - **Primera línea**: qué, cuándo y gancho (es lo único visible antes de «más»).
-- Después, en frases cortas o lista: descripción, quién actúa, lugar, precios y
+- Después, en frases cortas o lista: descripción, quién actúa, precios y
   condiciones, inscripción y contacto.
 - Mismas reglas de fecha y hora que en el cartel (mes en letra, «19:30 H»).
+- **No incluyas la dirección del club** ni una línea de ubicación junto a la
+  fecha y la hora («📍 Club Deportivo Estoril II, calle…»): la dirección ya
+  está en el perfil del club en todas las redes. Indica el lugar solo si
+  aporta algo: una zona concreta dentro del club («en el salón social», «pista
+  3») o un evento que se celebra fuera del club.
 - Si la comida aparece ilustrada, añade «Imagen ilustrativa».
-- Cierra con 3-5 hashtags como mucho; emojis con moderación.
+- **Etiquetas**: incluye siempre **`#clubestoril2`**, con el 2 en número (no
+  «#clubestorilII» ni «#clubestorildos»), y como mucho dos o tres más
+  relacionadas con el evento. Emojis con moderación.
+
+### Versión resumida para X (Twitter)
+
+- **Máximo 280 caracteres**, contando espacios, emojis y etiquetas. Cuéntalos
+  antes de entregar.
+- Solo lo esencial: qué, fecha, hora y precio; un gancho breve si cabe.
+- Mismas reglas: mes en letra, hora en 24 h con «H», sin dirección.
+- `#clubestoril2` y, si sobra sitio, una etiqueta más.
 
 ## Paso 10 — Revisión antes de entregar
 
@@ -326,7 +346,9 @@ ilustraciones sencillas de dibujo, nunca con aspecto de fotografía».
       en ese caso se ha avisado); datos y escudo dentro de la zona segura.
 - [ ] El título se lee con la imagen reducida al tamaño de una miniatura.
 - [ ] Sin comida fotorrealista, personas fotorrealistas, personajes ni marcas ajenas.
-- [ ] Pie de publicación y texto alternativo entregados.
+- [ ] Pie de publicación, versión para X (280 caracteres como máximo) y texto
+      alternativo entregados; `#clubestoril2` en ambos textos y sin dirección
+      del club.
 
 ## Ejemplo
 
@@ -349,6 +371,11 @@ Pie de publicación:
 > el reno.
 >
 > 🎟️ Socios gratis · No socios 3 €
-> 📍 Club Deportivo Estoril II
 >
-> #ClubEstoril2 #Navidad #EspectáculoNavideño
+> #clubestoril2 #Navidad #EspectáculoNavideño
+
+Versión para X:
+
+> 🎄 Gran Espectáculo Navideño de Líder Show: sábado 19 de diciembre a las
+> 19:30 H. Papá Noel, el Grinch y Rodolfo el reno en un show para toda la
+> familia. Socios gratis · No socios 3 € #clubestoril2 #Navidad

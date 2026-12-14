@@ -5,7 +5,8 @@ Deportivo Estoril II publica en redes sociales, junto con el pie de publicación
 
 ## Qué consigue
 
-- Carteles con poco texto: el detalle va en el pie de publicación.
+- Carteles con poco texto: el detalle va en el pie de publicación, que se
+  entrega junto con una versión resumida para X y la etiqueta `#clubestoril2`.
 - El escudo oficial del club, con brillo o sombra según el fondo: superpuesto
   por código o, si el asistente no puede, integrado a partir de la imagen de
   referencia y su descripción.
