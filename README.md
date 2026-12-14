@@ -11,7 +11,8 @@ Deportivo Estoril II publica en redes sociales, junto con el pie de publicación
   de la imagen de referencia y su descripción o, en el modo avanzado,
   superpuesto por código.
 - Fechas con el mes en letra (nunca solo con números, como «11/12») y horas en formato 24 horas con «H» (`19:30 H`).
-- Menús y ofertas con ilustraciones no fotorrealistas.
+- Menús y platos del restaurante con ilustraciones no fotorrealistas (el resto
+  de carteles, con estilo libre).
 - Un único formato 1:1 compatible con Facebook, Instagram, X, WhatsApp, Telegram y Google Maps.
 
 ## Contenido

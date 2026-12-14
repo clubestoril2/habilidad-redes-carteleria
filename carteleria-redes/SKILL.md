@@ -1,6 +1,6 @@
 ---
 name: carteleria-redes
-description: Crea carteles para las publicaciones en redes sociales (Facebook, Instagram, X, WhatsApp, Telegram y Google Maps) del Club Deportivo Estoril II, junto con el pie de publicación. Úsala siempre que se pida un cartel, imagen, anuncio o publicación de un evento, torneo, fiesta, actividad, menú u oferta del club, o un prompt para generarlo con IA. Garantiza poco texto en la imagen, el escudo del club bien reproducido, fechas y horas en formato del club e ilustraciones no fotorrealistas de comida.
+description: Crea carteles para las publicaciones en redes sociales (Facebook, Instagram, X, WhatsApp, Telegram y Google Maps) del Club Deportivo Estoril II, junto con el pie de publicación. Úsala siempre que se pida un cartel, imagen, anuncio o publicación de un evento, torneo, fiesta, actividad, menú u oferta del club, o un prompt para generarlo con IA. Garantiza poco texto en la imagen, el escudo del club bien reproducido, fechas y horas en formato del club e ilustraciones no fotorrealistas en los menús y platos del restaurante.
 ---
 
 # Cartelería para redes del Club Deportivo Estoril II
@@ -119,12 +119,13 @@ el aro negro; si es **claro**, sombra suave, para que se vea el aro amarillo.
 
 - **Una idea visual**, no un collage; fondo sencillo detrás del texto.
 - Letra gruesa y sencilla, alto contraste, dos tipografías como mucho.
-- **Comida, menús y ofertas: siempre ilustración no fotorrealista** (dibujo
-  plano, acuarela, cómic). Nunca fotos generadas de hamburguesas, platos o
-  bebidas: el plato real no será igual y puede dar lugar a reclamaciones por
-  publicidad engañosa. Añade «Imagen ilustrativa» al texto de la publicación.
-- **Sin personas fotorrealistas** que parezcan artistas, monitores o socios
-  reales, y sin niños realistas.
+- **Menús y platos del restaurante: siempre ilustración no fotorrealista**
+  (dibujo plano, acuarela, cómic). Nunca fotos generadas de hamburguesas,
+  platos o bebidas: el plato real no será igual y puede dar lugar a
+  reclamaciones por publicidad engañosa. Añade «Imagen ilustrativa» al texto
+  de la publicación. **Esta norma solo afecta a la comida y la bebida**: en el
+  resto de carteles (eventos, torneos, fiestas) el estilo es libre y puede ser
+  fotorrealista.
 - **Sin dibujar personajes ni marcas ajenas** (Grinch, Disney, superhéroes).
   Se pueden **nombrar** por escrito, en el cartel y en la publicación, si
   forman parte del evento; lo que no se hace es dibujarlos. En la imagen,
@@ -134,7 +135,9 @@ Prompt de la imagen (rellena los corchetes):
 
 ```text
 Cartel para redes sociales, formato cuadrado 1:1.
-Estilo: ilustración plana no fotorrealista, colores [paleta], fondo sencillo.
+Estilo: [el que mejor encaje con el evento], colores [paleta], fondo sencillo.
+[Solo si es un menú o aparecen platos o bebidas: la comida, en ilustración de
+dibujo no fotorrealista, nunca con aspecto de fotografía.]
 Motivo principal: [una sola idea visual del evento].
 
 Texto, en español, exactamente así y sin ningún otro texto:
@@ -155,8 +158,7 @@ granate en el centro; dos gallos color crema arriba a la izquierda; abajo a la
 derecha «CLUB / DEPORTIVO / ESTORIL / II» en mayúsculas negras.
 [Fondo oscuro: halo claro alrededor del escudo. / Fondo claro: sombra suave.]
 
-No dibujes otros escudos, logotipos, marcas, personajes conocidos, personas
-fotorrealistas ni comida fotorrealista. Sin eslóganes, enlaces ni códigos QR.
+No dibujes otros escudos, logotipos, marcas, personajes conocidos. Sin eslóganes, enlaces ni códigos QR.
 ```
 
 ## 6. Los textos de la publicación
@@ -182,7 +184,8 @@ qué, fecha, hora y precio; con `#clubestoril2`.
 - [ ] Cinco bloques y unas 30 palabras como máximo en el cartel, con lo más
       destacado del evento incluido y sin frases de relleno.
 - [ ] Fecha con el mes en letra; hora en 24 h con «H».
-- [ ] Sin comida ni personas fotorrealistas, sin personajes ni marcas ajenas.
+- [ ] Si hay comida o bebida, en ilustración no fotorrealista; sin personajes ni
+      marcas ajenas dibujados.
 - [ ] Texto completo y versión para X, con `#clubestoril2` y sin dirección.
 
 Y pide a quien lo va a publicar que compruebe el escudo contra el original:
