@@ -12,6 +12,7 @@ Según la luminosidad del fondo en la zona del escudo se añade un realce:
 Uso:
   python3 poner_escudo.py cartel.png cartel-final.png
   python3 poner_escudo.py cartel.png final.png --esquina sup-der --ancho 0.20
+  python3 poner_escudo.py cartel.png final.png --margen-v 0.14   # cartel 1:1 multired
 
 Requiere Pillow (pip install pillow).
 """
@@ -33,6 +34,9 @@ def main():
                    help="ancho del escudo como fracción del ancho del cartel (0.18)")
     p.add_argument("--margen", type=float, default=0.04,
                    help="margen al borde como fracción del ancho del cartel (0.04)")
+    p.add_argument("--margen-v", type=float, default=None,
+                   help="margen vertical como fracción del ALTO del cartel "
+                        "(por defecto, igual que el margen horizontal)")
     p.add_argument("--realce", choices=("auto", "brillo", "sombra", "no"), default="auto")
     p.add_argument("--escudo", default=str(ESCUDO), help="PNG del escudo con transparencia")
     a = p.parse_args()
@@ -47,7 +51,8 @@ def main():
 
     m = round(cartel.width * a.margen)
     x = m if a.esquina.endswith("izq") else cartel.width - w - m
-    y = m if a.esquina.startswith("sup") else cartel.height - h - m
+    mv = m if a.margen_v is None else round(cartel.height * a.margen_v)
+    y = mv if a.esquina.startswith("sup") else cartel.height - h - mv
 
     realce = a.realce
     if realce == "auto":

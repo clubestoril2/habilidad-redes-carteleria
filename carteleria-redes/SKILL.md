@@ -73,7 +73,7 @@ enlazados, letras inventadas). El método fiable es:
 2. Superponer el escudo real con el script:
 
    ```bash
-   python3 scripts/poner_escudo.py cartel.png cartel-final.png
+   python3 scripts/poner_escudo.py cartel.png cartel-final.png --margen-v 0.14
    python3 scripts/poner_escudo.py cartel.png cartel-final.png --esquina sup-der --ancho 0.20
    ```
 
@@ -111,32 +111,35 @@ recomendado: entre el 15 % y el 22 % del ancho del cartel.
 
 ## Paso 5 — Formato según la red
 
-**Por defecto, un único cartel en 4:5 vertical (1080×1350) para todas las
-redes.** Es la proporción más compatible: Instagram, Facebook, X, WhatsApp y
-Telegram la muestran entera en el móvil, sin recortes, y ocupa más pantalla
-que el cuadrado. Úsala siempre que el cartel vaya a varias redes o no se
-indique ninguna.
+El club publica el mismo cartel en **Facebook, Instagram, X (Twitter),
+WhatsApp, Telegram y Google Maps** (ficha de empresa).
+
+**Por defecto, un único cartel cuadrado 1:1 (1080×1080).** Es la proporción
+más compatible con las seis: Instagram, Facebook, X, WhatsApp y Telegram lo
+muestran entero, y Google Maps —que enseña las publicaciones en un marco
+apaisado 4:3— solo le recorta una franja fina arriba y abajo. Un cartel
+vertical pierde mucho más en Google Maps.
 
 Para que ese único cartel funcione en todas partes:
 
-- **Todo lo importante dentro del cuadrado central** (1080×1080, es decir,
-  dejando libres 135 px arriba y abajo): título, fecha, hora, precio y escudo.
-  Las cuadrículas de perfil y algunas vistas previas recortan los bordes
-  superior e inferior; en esas franjas solo va fondo o decoración.
+- **Todo lo imprescindible dentro de la banda central 4:3** (1080×810, es
+  decir, dejando libres 135 px arriba y abajo): título, fecha, hora, precio y
+  escudo. En esas dos franjas solo va fondo o decoración.
 - Nada de texto a menos de un 5 % de los bordes laterales.
-- No generar proporciones más altas (2:3, 9:16) para publicaciones: varias
-  redes las recortan.
+- Al superponer el escudo, bájalo a la banda central con `--margen-v 0.14`.
+- No generar carteles verticales altos (2:3, 9:16) para publicaciones.
 
 Solo si se pide expresamente otra pieza:
 
 | Destino | Proporción | Tamaño |
 |---|---|---|
+| Solo Instagram / Facebook (más presencia en pantalla) | 4:5 vertical | 1080×1350 |
 | Historia de Instagram / Facebook, estado de WhatsApp | 9:16 vertical | 1080×1920 |
-| Solo WhatsApp / Telegram, o se pide cuadrado | 1:1 | 1080×1080 |
 
+- En 4:5, lo importante dentro del cuadrado central.
 - En historias, deja libres unos **250 px arriba y 350 px abajo**: los tapa la
-  interfaz de la aplicación. Si no hay versión 9:16, el cartel 4:5 se puede
-  subir a la historia tal cual, centrado sobre un fondo de color.
+  interfaz de la aplicación. Si no hay versión 9:16, el cartel cuadrado se
+  puede subir a la historia tal cual, centrado sobre un fondo de color.
 
 ## Paso 6 — Diseño que se lee en un móvil
 
@@ -175,7 +178,7 @@ Estructura, en este orden: formato, estilo, motivo principal, textos literales
 entre comillas con su jerarquía, zona reservada para el escudo y prohibiciones.
 
 ```text
-Cartel para publicación en redes sociales, formato vertical 4:5 (1080×1350).
+Cartel para publicación en redes sociales, formato cuadrado 1:1 (1080×1080).
 Estilo: ilustración plana no fotorrealista, colores [paleta], fondo sencillo.
 Motivo principal: [una sola idea visual relacionada con el evento].
 
@@ -185,7 +188,9 @@ Texto, en español, exactamente así y sin añadir ningún otro texto:
 - Tercer nivel: «[Socios gratis · No socios 3 €]»
 
 Tipografía gruesa y muy legible, alto contraste con el fondo, márgenes amplios.
-Deja la esquina superior izquierda vacía y lisa (sin texto ni adornos): ahí se
+Todo el texto dentro de la banda horizontal central (deja sin texto el 13 %
+superior y el 13 % inferior, solo con fondo o decoración).
+Deja la zona superior izquierda vacía y lisa (sin texto ni adornos): ahí se
 superpondrá después el escudo del club.
 No dibujes escudos, logotipos, aros olímpicos, marcas, personajes conocidos,
 personas fotorrealistas ni comida fotorrealista. No añadas eslóganes, enlaces,
@@ -212,7 +217,7 @@ ilustraciones sencillas de dibujo, nunca con aspecto de fotografía».
 - [ ] Fecha con el mes en letra y día de la semana correcto; hora en 24 h con «H».
 - [ ] Escudo oficial superpuesto, sin deformar, con realce según el fondo; no
       hay un segundo escudo ni aros dibujados por la IA.
-- [ ] Proporción 4:5 (salvo que se pida otra) y datos dentro del cuadrado central.
+- [ ] Proporción 1:1 (salvo que se pida otra) y datos y escudo dentro de la banda central 4:3.
 - [ ] El título se lee con la imagen reducida al tamaño de una miniatura.
 - [ ] Sin comida fotorrealista, personas fotorrealistas, personajes ni marcas ajenas.
 - [ ] Pie de publicación y texto alternativo entregados.
