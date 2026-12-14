@@ -226,4 +226,4 @@ Pie de publicación:
 > 🎟️ Socios gratis · No socios 3 €
 > 📍 Club Deportivo Estoril II
 >
-> #ClubEstoril2 #Navidad #Móstoles
+> #ClubEstoril2 #Navidad #EspectáculoNavideño
