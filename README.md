@@ -7,41 +7,46 @@ Deportivo Estoril II publica en redes sociales, junto con el pie de publicación
 
 - Carteles con poco texto: el detalle va en el pie de publicación, que se
   entrega junto con una versión resumida para X y la etiqueta `#clubestoril2`.
-- El escudo oficial del club, con brillo o sombra según el fondo: superpuesto
-  por código o, si el asistente no puede, integrado a partir de la imagen de
-  referencia y su descripción.
+- El escudo del club, con brillo o sombra según el fondo: integrado a partir
+  de la imagen de referencia y su descripción o, en el modo avanzado,
+  superpuesto por código.
 - Fechas con el mes en letra (nunca solo con números, como «11/12») y horas en formato 24 horas con «H» (`19:30 H`).
 - Menús y ofertas con ilustraciones no fotorrealistas.
 - Un único formato 1:1 compatible con Facebook, Instagram, X, WhatsApp, Telegram y Google Maps.
 
 ## Contenido
 
-- `carteleria-redes/SKILL.md` — las instrucciones de la habilidad.
+- `carteleria-redes/SKILL.md` — las normas, sencillas y válidas para cualquier
+  asistente (ChatGPT, Claude, Gemini…): una sola imagen por petición, sin
+  código ni montajes.
+- `carteleria-redes/avanzado.md` — instrucciones adicionales solo para
+  asistentes que pueden ejecutar código (Claude): pegan el escudo real con el
+  script y revisan el resultado.
 - `carteleria-redes/assets/` — escudo oficial (6000×6000 y copia de 1024×1024),
   descargado de <https://www.clubestoril2.es/el-club/imagen-de-marca/>.
 - `carteleria-redes/scripts/poner_escudo.py` — superpone el escudo sobre un
-  cartel (requiere Python y Pillow).
+  cartel (requiere Python y Pillow). Solo lo usa el modo avanzado.
 
 ## Instalación
 
-- **Claude (web o aplicación)**: comprime la carpeta `carteleria-redes` en un
-  ZIP y súbelo en Configuración → Capacidades → Habilidades.
+### Claude
+
+- **Web o aplicación**: comprime la carpeta `carteleria-redes` en un ZIP y
+  súbelo en Configuración → Capacidades → Habilidades.
 - **Claude Code**: copia la carpeta `carteleria-redes` en `~/.claude/skills/`
   o en `.claude/skills/` del proyecto.
 
 ### ChatGPT u otros asistentes
 
-La habilidad también sirve fuera de Claude:
+Solo hacen falta dos ficheros; `avanzado.md` y el script **no** se usan:
 
-1. Crea un proyecto o un GPT personalizado y pega el contenido de
-   `carteleria-redes/SKILL.md` como instrucciones.
-2. Sube `carteleria-redes/assets/escudo-estoril2-1024.png` como fichero del
-   proyecto, o adjúntalo en cada conversación.
+1. Pega el contenido de `carteleria-redes/SKILL.md` como instrucciones de un
+   proyecto o GPT personalizado, o al principio de la conversación.
+2. Adjunta `carteleria-redes/assets/escudo-estoril2-1024.png`.
 
-Si el asistente no puede superponer el escudo por código, lo integrará a
-partir de esa imagen y de la descripción incluida en la habilidad («vía B»).
-En ese caso conviene comparar siempre el escudo del cartel con el original
-antes de publicar.
+El asistente genera el cartel en una sola imagen, con el escudo incluido a
+partir de esa referencia. Como el escudo lo redibuja la IA, conviene
+compararlo siempre con el original antes de publicar.
 
 ## Uso
 
