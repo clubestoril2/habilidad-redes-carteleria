@@ -111,18 +111,32 @@ recomendado: entre el 15 % y el 22 % del ancho del cartel.
 
 ## Paso 5 — Formato según la red
 
+**Por defecto, un único cartel en 4:5 vertical (1080×1350) para todas las
+redes.** Es la proporción más compatible: Instagram, Facebook, X, WhatsApp y
+Telegram la muestran entera en el móvil, sin recortes, y ocupa más pantalla
+que el cuadrado. Úsala siempre que el cartel vaya a varias redes o no se
+indique ninguna.
+
+Para que ese único cartel funcione en todas partes:
+
+- **Todo lo importante dentro del cuadrado central** (1080×1080, es decir,
+  dejando libres 135 px arriba y abajo): título, fecha, hora, precio y escudo.
+  Las cuadrículas de perfil y algunas vistas previas recortan los bordes
+  superior e inferior; en esas franjas solo va fondo o decoración.
+- Nada de texto a menos de un 5 % de los bordes laterales.
+- No generar proporciones más altas (2:3, 9:16) para publicaciones: varias
+  redes las recortan.
+
+Solo si se pide expresamente otra pieza:
+
 | Destino | Proporción | Tamaño |
 |---|---|---|
-| Publicación de Instagram / Facebook (por defecto) | 4:5 vertical | 1080×1350 |
 | Historia de Instagram / Facebook, estado de WhatsApp | 9:16 vertical | 1080×1920 |
-| WhatsApp / Telegram / uso general | 1:1 cuadrado | 1080×1080 |
+| Solo WhatsApp / Telegram, o se pide cuadrado | 1:1 | 1080×1080 |
 
-- Si no se indica la red, usa **4:5**.
-- En 4:5, mantén título, fecha y escudo dentro del **cuadrado central**: la
-  cuadrícula del perfil recorta los bordes.
 - En historias, deja libres unos **250 px arriba y 350 px abajo**: los tapa la
-  interfaz de la aplicación.
-- Margen general: nada de texto a menos de un 5 % del borde.
+  interfaz de la aplicación. Si no hay versión 9:16, el cartel 4:5 se puede
+  subir a la historia tal cual, centrado sobre un fondo de color.
 
 ## Paso 6 — Diseño que se lee en un móvil
 
@@ -198,7 +212,7 @@ ilustraciones sencillas de dibujo, nunca con aspecto de fotografía».
 - [ ] Fecha con el mes en letra y día de la semana correcto; hora en 24 h con «H».
 - [ ] Escudo oficial superpuesto, sin deformar, con realce según el fondo; no
       hay un segundo escudo ni aros dibujados por la IA.
-- [ ] Proporción correcta y datos dentro de las zonas seguras.
+- [ ] Proporción 4:5 (salvo que se pida otra) y datos dentro del cuadrado central.
 - [ ] El título se lee con la imagen reducida al tamaño de una miniatura.
 - [ ] Sin comida fotorrealista, personas fotorrealistas, personajes ni marcas ajenas.
 - [ ] Pie de publicación y texto alternativo entregados.

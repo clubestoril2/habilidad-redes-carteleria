@@ -10,7 +10,7 @@ Deportivo Estoril II publica en redes sociales, junto con el pie de publicación
   según el fondo.
 - Fechas con el mes en letra y horas en formato 24 horas con «H» (`19:30 H`).
 - Menús y ofertas con ilustraciones no fotorrealistas.
-- Formatos y zonas seguras para Instagram, Facebook, WhatsApp y Telegram.
+- Un único formato 4:5 compatible con Instagram, Facebook, X, WhatsApp y Telegram.
 
 ## Contenido
 
