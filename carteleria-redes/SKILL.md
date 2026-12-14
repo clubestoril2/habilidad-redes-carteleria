@@ -49,11 +49,23 @@ Reglas:
 
 ## Paso 3 — Fechas y horas
 
-- **El mes siempre escrito en letra**, completo o con al menos tres caracteres:
-  «Sábado 19 de diciembre» o «Sáb 19 dic». Nunca «Sábado 19» a secas ni «19/12».
+- **El mes va escrito en letra, y preferiblemente completo**: «Sábado 19 de
+  diciembre». La forma completa es la normal; no la abrevies por sistema.
+- **Abrevia el mes a tres letras («19 dic») solo en dos casos**:
+  - cuando la fecha completa **no quepa** en el diseño con un tamaño legible; o
+  - cuando te den la fecha **solo con números** («11/12», «11-12»). Nunca la
+    copies tal cual al cartel: conviértela a mes en letra («11 dic» o «11 de
+    diciembre»).
+- **Por qué no valen las fechas solo con números**: «11/12» puede leerse como
+  11 de diciembre, como 12 de noviembre o como «los días 11 y 12» del mes en
+  curso. Con el mes en letra no hay confusión posible.
+- Si una fecha numérica es ambigua y el contexto no la aclara (el día de la
+  semana, la temporada, la fecha de hoy), **pregunta** antes de generar.
+- Tampoco vale el día sin mes («Sábado 19» a secas).
 - **Horas siempre en formato 24 horas y con una H detrás**: «19:30 H», «09:00 H».
   Nunca «7:30 pm», «7 y media» ni «19:30» sin H.
-- Rangos: «de 10:00 H a 14:00 H». Varios días: «19 y 20 dic», «del 19 al 21 dic».
+- Rangos: «de 10:00 H a 14:00 H». Varios días: «19 y 20 de diciembre»,
+  «del 19 al 21 de diciembre».
 - El año solo si el evento no es del año en curso.
 - Precios con el símbolo detrás y espacio: «3 €».
 
@@ -206,7 +218,7 @@ Motivo principal: [una sola idea visual relacionada con el evento].
 
 Texto, en español, exactamente así y sin añadir ningún otro texto:
 - Título grande: «[TÍTULO]»
-- Segundo nivel: «[Sáb 19 dic · 19:30 H]»
+- Segundo nivel: «[Sábado 19 de diciembre · 19:30 H]»
 - Tercer nivel: «[Socios gratis · No socios 3 €]»
 
 Tipografía gruesa y muy legible, alto contraste con el fondo, márgenes amplios.
@@ -236,7 +248,8 @@ ilustraciones sencillas de dibujo, nunca con aspecto de fotografía».
 - [ ] Máximo cinco bloques de texto y unas 20 palabras en el cartel.
 - [ ] Texto leído letra a letra: sin erratas, tildes y «ñ» correctas, sin
       palabras inventadas.
-- [ ] Fecha con el mes en letra y día de la semana correcto; hora en 24 h con «H».
+- [ ] Fecha con el mes en letra (ninguna solo con números) y día de la semana
+      correcto; hora en 24 h con «H».
 - [ ] Escudo oficial superpuesto, sin deformar, con realce según el fondo; no
       hay un segundo escudo ni aros dibujados por la IA.
 - [ ] Proporción 1:1, salvo que se haya pedido otra o el contenido la requiera (y
@@ -254,7 +267,7 @@ Noel, el Grinch y Rodolfo el reno».
 Texto del cartel:
 
 - «Gran Espectáculo Navideño»
-- «Sáb 19 dic · 19:30 H»
+- «Sábado 19 de diciembre · 19:30 H»
 - «Socios gratis · No socios 3 €»
 
 Pie de publicación:

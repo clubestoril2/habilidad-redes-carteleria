@@ -8,7 +8,7 @@ Deportivo Estoril II publica en redes sociales, junto con el pie de publicación
 - Carteles con poco texto: el detalle va en el pie de publicación.
 - El escudo oficial del club, sin deformar, superpuesto con brillo o sombra
   según el fondo.
-- Fechas con el mes en letra y horas en formato 24 horas con «H» (`19:30 H`).
+- Fechas con el mes en letra (nunca solo con números, como «11/12») y horas en formato 24 horas con «H» (`19:30 H`).
 - Menús y ofertas con ilustraciones no fotorrealistas.
 - Un único formato 1:1 compatible con Facebook, Instagram, X, WhatsApp, Telegram y Google Maps.
 
