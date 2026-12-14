@@ -126,10 +126,25 @@ el aro negro; si es **claro**, sombra suave, para que se vea el aro amarillo.
   de la publicación. **Esta norma solo afecta a la comida y la bebida**: en el
   resto de carteles (eventos, torneos, fiestas) el estilo es libre y puede ser
   fotorrealista.
-- **Sin dibujar personajes ni marcas ajenas** (Grinch, Disney, superhéroes).
-  Se pueden **nombrar** por escrito, en el cartel y en la publicación, si
-  forman parte del evento; lo que no se hace es dibujarlos. En la imagen,
-  motivos genéricos (gorros, regalos, adornos).
+- **Personajes ajenos: solo si la petición los nombra expresamente** como
+  parte del evento («vendrá el Grinch»). No añadas por tu cuenta personajes
+  conocidos que no te hayan pedido.
+  - **Figuras tradicionales o de dominio público** (Papá Noel, Reyes Magos,
+    elfos, muñeco de nieve): se dibujan libremente.
+  - **Personajes con derechos vigentes** (el Grinch, Disney, superhéroes,
+    dibujos animados): se pueden dibujar si se han pedido, pero en una
+    **versión propia**, en el estilo del cartel, sin copiar ni calcar el
+    diseño de sus libros, películas o productos, y sin logotipos, tipografías
+    ni títulos oficiales. Nada que sugiera que es un producto oficial.
+  - En ese caso, **avisa en la respuesta** de que el personaje tiene derechos
+    vigentes, de que una versión reconocible puede necesitar permiso y de que
+    la decisión de publicarlo es del club.
+  - Alternativa preferible: usar la foto o el material promocional que
+    facilite la empresa que trae el espectáculo.
+  - Si el generador de imágenes se niega a dibujarlo, no insistas: usa motivos
+    genéricos y nombra al personaje por escrito.
+- **Sin logotipos ni marcas de terceros**, salvo que los facilite el club
+  (patrocinadores).
 
 Prompt de la imagen (rellena los corchetes):
 
@@ -158,8 +173,8 @@ granate en el centro; dos gallos color crema arriba a la izquierda; abajo a la
 derecha «CLUB / DEPORTIVO / ESTORIL / II» en mayúsculas negras.
 [Fondo oscuro: halo claro alrededor del escudo. / Fondo claro: sombra suave.]
 
-No dibujes otros escudos, logotipos, marcas ni personajes conocidos. Sin
-eslóganes, enlaces ni códigos QR.
+No dibujes otros escudos, logotipos ni marcas, ni personajes conocidos que no
+se hayan pedido. Sin eslóganes, enlaces ni códigos QR.
 ```
 
 ## 6. Los textos de la publicación
@@ -185,8 +200,8 @@ qué, fecha, hora y precio; con `#clubestoril2`.
 - [ ] Cinco bloques y unas 30 palabras como máximo en el cartel, con lo más
       destacado del evento incluido y sin frases de relleno.
 - [ ] Fecha con el mes en letra; hora en 24 h con «H».
-- [ ] Si hay comida o bebida, en ilustración no fotorrealista; sin personajes ni
-      marcas ajenas dibujados.
+- [ ] Si hay comida o bebida, en ilustración no fotorrealista; personajes
+      ajenos solo si se han pedido, y con el aviso si tienen derechos vigentes.
 - [ ] Texto completo y versión para X, con `#clubestoril2` y sin dirección.
 
 Y pide a quien lo va a publicar que compruebe el escudo contra el original:
