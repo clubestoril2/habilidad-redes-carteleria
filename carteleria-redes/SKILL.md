@@ -158,7 +158,8 @@ granate en el centro; dos gallos color crema arriba a la izquierda; abajo a la
 derecha «CLUB / DEPORTIVO / ESTORIL / II» en mayúsculas negras.
 [Fondo oscuro: halo claro alrededor del escudo. / Fondo claro: sombra suave.]
 
-No dibujes otros escudos, logotipos, marcas, personajes conocidos. Sin eslóganes, enlaces ni códigos QR.
+No dibujes otros escudos, logotipos, marcas ni personajes conocidos. Sin
+eslóganes, enlaces ni códigos QR.
 ```
 
 ## 6. Los textos de la publicación
