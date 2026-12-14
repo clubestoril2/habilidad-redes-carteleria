@@ -1,6 +1,6 @@
 ---
 name: carteleria-redes
-description: Crea carteles para las publicaciones en redes sociales (Instagram, Facebook, WhatsApp, Telegram) del Club Deportivo Estoril II, junto con el pie de publicación. Úsala siempre que se pida un cartel, imagen, anuncio o publicación de un evento, torneo, fiesta, actividad, menú u oferta del club, o un prompt para generarlo con IA. Garantiza poco texto en la imagen, el escudo oficial sin deformar, fechas y horas en formato del club e ilustraciones no fotorrealistas de comida.
+description: Crea carteles para las publicaciones en redes sociales (Facebook, Instagram, X, WhatsApp, Telegram y Google Maps) del Club Deportivo Estoril II, junto con el pie de publicación. Úsala siempre que se pida un cartel, imagen, anuncio o publicación de un evento, torneo, fiesta, actividad, menú u oferta del club, o un prompt para generarlo con IA. Garantiza poco texto en la imagen, el escudo oficial sin deformar, fechas y horas en formato del club e ilustraciones no fotorrealistas de comida.
 ---
 
 # Cartelería para redes del Club Deportivo Estoril II
