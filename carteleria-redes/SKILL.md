@@ -75,51 +75,94 @@ El escudo oficial está en `assets/`:
 
 - `escudo-estoril2-6000.png` — original a máxima resolución (6000×6000, con
   transparencia). Es el que usa el script.
-- `escudo-estoril2-1024.png` — copia ligera para adjuntar como referencia.
+- `escudo-estoril2-1024.png` — copia ligera para adjuntar como imagen de
+  referencia a un generador de imágenes.
 
-**La IA no debe dibujar el escudo**: lo deforma (gallos irreconocibles, aros mal
-enlazados, letras inventadas). El método fiable es:
+Hay dos formas de ponerlo. Elige según lo que puedas hacer:
 
-1. Generar el cartel **sin escudo**, pidiendo una esquina superior despejada
-   (sin texto ni adornos importantes).
-2. Superponer el escudo real con el script:
+- **Vía A — superponerlo por código.** Si puedes ejecutar Python (Claude con
+  ejecución de código, Claude Code, o cualquier asistente con intérprete de
+  código y acceso al PNG). Es la más fiable: el escudo es el fichero real,
+  píxel a píxel. Úsala siempre que esté disponible.
+- **Vía B — integrarlo con imagen de referencia.** Si generas la imagen
+  directamente y no puedes superponer nada por código (por ejemplo, ChatGPT
+  generando la imagen). El modelo redibuja el escudo, así que hay que darle la
+  referencia, la descripción y revisar el resultado.
+
+### Descripción del escudo
+
+Sirve para la vía B (va dentro del prompt) y para revisar el resultado en
+ambas vías.
+
+- **Sobre el escudo, fuera de él y tocando su borde superior, los cinco aros
+  olímpicos** enlazados: fila de arriba azul, negro y rojo (de izquierda a
+  derecha); fila de abajo amarillo y verde. Los aros son más anchos que el
+  escudo.
+- **Escudo** de fondo blanco con contorno negro grueso: borde superior recto,
+  lados rectos y parte inferior curvada que termina en punta.
+- **Franja roja diagonal** con bordes negros que lo cruza de la esquina
+  inferior izquierda a la esquina superior derecha.
+- **En el centro de la franja, una raqueta de tenis** de color granate oscuro,
+  inclinada como la franja, con la cabeza hacia arriba a la derecha y el mango
+  hacia abajo a la izquierda. Una sola raqueta, sin pelota.
+- **Arriba a la izquierda, dos gallos** portugueses iguales, uno junto a otro
+  y mirando a la izquierda: cuerpo color crema, cresta y corazones en magenta,
+  base azul.
+- **Abajo a la derecha, el texto** en mayúsculas negras de palo seco, en
+  cuatro líneas: «CLUB» / «DEPORTIVO» / «ESTORIL» / «II».
+- No hay nada más: ni lema, ni año, ni estrellas, ni balones, ni laureles.
+
+### Vía A — superponerlo por código
+
+1. Genera el cartel **sin escudo**, pidiendo la zona superior izquierda
+   despejada (sin texto ni adornos importantes).
+2. Superpón el escudo real con el script:
 
    ```bash
    python3 scripts/poner_escudo.py cartel.png cartel-final.png --margen-v 0.14
    python3 scripts/poner_escudo.py cartel.png cartel-final.png --esquina sup-der --ancho 0.20
    ```
 
-   El script mide el fondo de esa esquina y añade el realce adecuado: **brillo
+   El script mide el fondo de esa zona y añade el realce adecuado: **brillo
    claro si el fondo es oscuro** (para que no se pierdan el aro negro ni el
    contorno) y **sombra oscura si el fondo es claro** (para que no se pierda el
    aro amarillo). Se puede forzar con `--realce brillo|sombra|no`.
 
-Si no puedes ejecutar el script, entrega el cartel sin escudo e indica que hay
-que superponer `escudo-estoril2-6000.png` en la esquina despejada con cualquier
-editor (Canva, el editor del móvil…), aplicando el mismo criterio de realce.
+### Vía B — integrarlo con imagen de referencia
 
-Solo si el generador de imágenes admite adjuntar una imagen de referencia y
-se insiste en que lo integre él, adjunta el PNG y exige que lo reproduzca **sin
-modificarlo**. Revísalo después contra esta descripción y, si no coincide,
-vuelve al método del script:
+1. **Ten el escudo adjunto.** Usa `escudo-estoril2-1024.png` (o el de 6000) como
+   imagen de referencia de la generación. Si no lo tienes en la conversación,
+   **pídelo antes de generar**; no dibujes el escudo de memoria ni solo a
+   partir de la descripción.
+2. **Incluye en el prompt** la instrucción de reproducirlo sin cambios y la
+   descripción completa de arriba (plantilla en el paso 8, variante B).
+3. **Pide el escudo pequeño y sobre fondo liso**: en la zona superior
+   izquierda, con un ancho del 15-22 % del cartel, sin nada que lo tape ni se
+   mezcle con él. Dile el realce según el fondo: halo claro alrededor si el
+   fondo es oscuro; sombra suave si es claro.
+4. **Revisa el resultado punto por punto** antes de entregarlo:
+   - [ ] Cinco aros, enlazados, con los colores en su orden (azul, negro, rojo
+         arriba; amarillo, verde abajo), encima del escudo.
+   - [ ] Dos gallos, arriba a la izquierda.
+   - [ ] Franja roja de abajo-izquierda a arriba-derecha, con una raqueta en
+         el centro.
+   - [ ] Texto «CLUB DEPORTIVO ESTORIL II» abajo a la derecha, bien escrito y
+         sin palabras añadidas.
+   - [ ] Sin elementos inventados y sin un segundo escudo en otra parte.
+5. **Si algo falla**, regenera indicando exactamente qué corregir («faltan los
+   gallos», «la raqueta no está en la franja»…), o edita solo esa zona si la
+   herramienta lo permite. **Tras dos intentos fallidos**, entrega el cartel
+   sin escudo, con esa zona despejada, y explica que hay que pegar el PNG
+   oficial con cualquier editor (Canva, el editor del móvil…). Un cartel sin
+   escudo es mejor que un cartel con el escudo mal.
+6. **Avisa siempre** en la respuesta de que el escudo lo ha redibujado la IA y
+   de que conviene compararlo con el original antes de publicar.
 
-- **Sobre el escudo, fuera de él, van los cinco aros olímpicos** enlazados:
-  arriba azul, negro y rojo; abajo amarillo y verde.
-- Escudo de fondo blanco con contorno negro grueso, parte superior recta y
-  parte inferior en punta redondeada.
-- Una **franja roja diagonal** con bordes negros lo cruza de abajo a la
-  izquierda hacia arriba a la derecha; **en el centro de la franja hay una
-  raqueta de tenis** de color granate oscuro.
-- **Arriba a la izquierda, dos gallos** portugueses (cuerpo crema, cresta y
-  detalles en magenta, base azul), uno junto a otro.
-- **Abajo a la derecha**, en mayúsculas negras de palo seco, cuatro líneas:
-  «CLUB / DEPORTIVO / ESTORIL / II».
-- Con fondo oscuro hay que realzar con brillo el aro negro; con fondo claro,
-  realzar con sombra el aro amarillo.
+### Normas de uso del escudo (ambas vías)
 
-Uso del escudo: no deformarlo, no recolorearlo, no recortarlo, no taparlo y
-dejar a su alrededor un margen libre de al menos el ancho de un aro. Ancho
-recomendado: entre el 15 % y el 22 % del ancho del cartel.
+No deformarlo, no recolorearlo, no recortarlo, no taparlo y dejar a su
+alrededor un margen libre de al menos el ancho de un aro. Ancho recomendado:
+entre el 15 % y el 22 % del ancho del cartel. Un solo escudo por cartel.
 
 ## Paso 5 — Formato según la red
 
@@ -231,6 +274,33 @@ personas fotorrealistas ni comida fotorrealista. No añadas eslóganes, enlaces,
 códigos QR ni texto decorativo.
 ```
 
+**Variante B** (el generador integra el escudo a partir de la imagen adjunta):
+sustituye los dos últimos párrafos de la plantilla por estos.
+
+```text
+En la zona superior izquierda, sobre fondo liso, coloca el escudo del club de
+la imagen adjunta, con un ancho aproximado del 18 % del cartel. Reprodúcelo
+EXACTAMENTE como en la imagen adjunta: mismas formas, colores, proporciones y
+texto; no lo redibujes en otro estilo, no lo simplifiques y no le añadas ni
+quites nada. Debe aparecer una sola vez. Su contenido es:
+- Encima del escudo, cinco aros olímpicos enlazados: arriba azul, negro y
+  rojo; abajo amarillo y verde.
+- Escudo blanco de contorno negro grueso, recto por arriba y acabado en punta
+  por abajo.
+- Franja roja diagonal con bordes negros, de la esquina inferior izquierda a
+  la superior derecha, con una raqueta de tenis granate en su centro.
+- Arriba a la izquierda, dos gallos portugueses color crema con cresta magenta
+  y base azul.
+- Abajo a la derecha, en mayúsculas negras, cuatro líneas: «CLUB»,
+  «DEPORTIVO», «ESTORIL», «II».
+[Fondo oscuro: rodea el escudo con un halo claro suave para que se vean el aro
+negro y el contorno. / Fondo claro: añade una sombra suave para que se vea el
+aro amarillo.]
+No dibujes ningún otro escudo, logotipo, marca, personaje conocido, persona
+fotorrealista ni comida fotorrealista. No añadas eslóganes, enlaces, códigos
+QR ni texto decorativo.
+```
+
 Para menús y ofertas, añade al estilo: «la comida se representa con
 ilustraciones sencillas de dibujo, nunca con aspecto de fotografía».
 
@@ -250,8 +320,8 @@ ilustraciones sencillas de dibujo, nunca con aspecto de fotografía».
       palabras inventadas.
 - [ ] Fecha con el mes en letra (ninguna solo con números) y día de la semana
       correcto; hora en 24 h con «H».
-- [ ] Escudo oficial superpuesto, sin deformar, con realce según el fondo; no
-      hay un segundo escudo ni aros dibujados por la IA.
+- [ ] Escudo presente una sola vez, con realce según el fondo: superpuesto por
+      código (vía A) o revisado contra la descripción (vía B).
 - [ ] Proporción 1:1, salvo que se haya pedido otra o el contenido la requiera (y
       en ese caso se ha avisado); datos y escudo dentro de la zona segura.
 - [ ] El título se lee con la imagen reducida al tamaño de una miniatura.
